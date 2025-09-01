@@ -1,0 +1,51 @@
+<mvc:View controllerName="playoutui.controller.ProductDetails"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:form="sap.ui.layout.form"> 
+
+    <f:FlexibleColumnLayout id="flexi">
+        <f:beginColumnPages>
+            <Page title="Product List" id="pg1">
+                <Table id="empTable"
+                       items="{productModel>/products}"
+                       mode="SingleSelectMaster"
+                       selectionChange="onRowPress">
+                    <columns>
+                        <Column><Text text="ID"/></Column>
+                        <Column><Text text="Name"/></Column>
+                        <Column><Text text="Price"/></Column>
+                    </columns>
+                    <ColumnListItem type="Active">
+                        <cells>
+                            <Text text="{productModel>id}"/>
+                            <Text text="{productModel>name}"/>
+                            <Text text="{productModel>price}"/>
+                        </cells>
+                    </ColumnListItem>
+                </Table>
+            </Page>
+        </f:beginColumnPages>
+
+        <f:midColumnPages>
+            <Page id="pg2" title="Product Details">
+                <form:SimpleForm editable="false">
+                    <Label text="Product ID:"/>
+                    <Text text="{productModel>id}"/>
+                    
+                    <Label text="Product Name:"/>
+                    <Text text="{productModel>name}"/>
+                    
+                    <Label text="Product Price:"/>
+                    <Text text="{productModel>price}"/>
+                    
+                    <Label text="Product Desp:"/>
+                    <Text text="{productModel>desp}"/>
+                    
+                    <Label text="Product Offer:"/>
+                    <Text text="{productModel>offer}"/>
+                </form:SimpleForm>
+            </Page>
+        </f:midColumnPages>
+    </f:FlexibleColumnLayout>
+</mvc:View>

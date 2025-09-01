@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/mvc/Controller"],function(n){"use strict";return n.extend("playoutui.controller.Home",{onInit:function(){},onUserPress:function(){this.getOwnerComponent().getRouter().navTo("ProductDetails")},onAdminPress:function(){this.getOwnerComponent().getRouter().navTo("Admin")}})});
+//# sourceMappingURL=Home.controller.js.map

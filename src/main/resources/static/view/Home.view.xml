@@ -1,0 +1,22 @@
+<mvc:View controllerName="playoutui.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="homeP" title="HOME">
+        <FlexBox id="flx" width="100%" height="100%" alignItems="Center" justifyContent="Center">
+            <Panel id="pn1" width="500px" headerText="Select Credentials">
+                <VBox id="vb1">
+                    <HBox id="hb1" justifyContent="SpaceBetween">
+                        <HBox id="hb2" alignItems="Center">
+                        <Label id="lb1" text="Users Select: "></Label>
+                        <Button id="btn1" text="User" type="Emphasized" class="sapUiSmallMarginBegin" press="onUserPress"></Button>
+                        </HBox>
+                        <HBox id="hb3" alignItems="Center">
+                         <Label id="lb2" text="Admin Select: "></Label>
+                         <Button id="btn2" text="Admin" type="Emphasized" class="sapUiSmallMarginBegin" press="onAdminPress"></Button>
+                         </HBox>
+                    </HBox>
+                </VBox>
+            </Panel>
+        </FlexBox>
+    </Page>
+</mvc:View>

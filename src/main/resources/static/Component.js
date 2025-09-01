@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/UIComponent","sap/ui/Device","playoutui/model/models","sap/ui/model/json/JSONModel"],function(t,e,o,i){"use strict";return t.extend("playoutui.Component",{metadata:{manifest:"json"},init:function(){t.prototype.init.apply(this,arguments);var e=new i;this.setModel(e,"productModel");e.loadData("http://localhost:8080/api/products");this.getRouter().initialize()}})});
+//# sourceMappingURL=Component.js.map
